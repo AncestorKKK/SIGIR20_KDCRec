@@ -1,14 +1,14 @@
-# NumberToArabicWords
+# coursewares
 converting Arabic numbers to words, e.g., 314 => ثلاثمائة و أربع عشرة.
  تحويل الأرقام العربية إلى كتابات
 ```java
         ArabicTools arabicTools = new ArabicTools();
 
         arabicTools.isFeminine = true;
-        System.out.println(arabicTools.numberToArabicWords("314")); 
+        System.out.println(arabicTools.coursewares("314")); 
         // ثلاثمائة و أربع عشرة 
         
-        System.out.println(arabicTools.numberToArabicWords("9872677829654774585269"));
+        System.out.println(arabicTools.coursewares("9872677829654774585269"));
         /*
         تسعة سكستيليونات
         و ثمانمائة و اثنان و سبعون كوينتليوناً 
@@ -26,6 +26,6 @@ the original implementation was in Qt, ported from https://github.com/01walid/Ar
 Android version
 ----
 
-[![ArabicNumberToWords](https://github.com/bluemix/NumberToArabicWordsAndroid/blob/master/device-2015-08-23-235431.png)](https://github.com/bluemix/NumberToArabicWordsAndroid)
+[![ArabicNumberToWords](https://github.com/bluemix/coursewaresAndroid/blob/master/device-2015-08-23-235431.png)](https://github.com/bluemix/coursewaresAndroid)
 
 
